@@ -1,7 +1,7 @@
 # Formulary — build your skin's formula
 
-**Live demo:** _add your deployed URL here after hosting (e.g. Netlify, Vercel, GitHub Pages)_
-**Repo:** _add your GitHub repository link here_
+**Live demo:** https://talha-topaz.vercel.app/
+**Repo:** https://github.com/abdullahcyberx/talha
 
 ## What it is
 
